@@ -1,0 +1,23 @@
+# Credentials — NEVER commit these
+firebase-service-account.json
+
+# Maven
+**/target/
+**/.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+**/.idea/
+**/*.iml
+**/.classpath
+**/.project
+**/.settings/
+
+# Docker
+**/mysql-data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
